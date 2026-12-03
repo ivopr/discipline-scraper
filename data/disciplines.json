@@ -46,21 +46,6 @@
     "source": "edital"
   },
   {
-    "name": "Edital de aluno especial – FURG – PPGComp",
-    "institution": "FURG – PPGComp",
-    "remote": null,
-    "regStart": "2026-08-05",
-    "regEnd": "2026-08-10",
-    "enrollStart": "2026-08-14",
-    "enrollEnd": "2026-08-14",
-    "regUrl": "https://ppgcomp.furg.br/images/SEI_0652732_Edital_6.pdf",
-    "matches": [
-      "- 23143P Introdução à Computação de Alto Desempenho"
-    ],
-    "note": "Dados lidos do PDF do edital. Confira o PDF antes de se inscrever.",
-    "source": "edital"
-  },
-  {
     "name": "Edital de aluno especial – UFG – PPGCC",
     "institution": "UFG – PPGCC",
     "remote": false,
@@ -625,6 +610,21 @@
     "matches": [],
     "note": "Aulas: 17/09/2026 a 02/10/2026. das 14 às 18h VIRTUAL. Bionorte é doutorado em rede: confirme com a secretaria se aceita aluno de mestrado e como se inscrever (sem janela de inscrição publicada).",
     "source": "bionorte"
+  },
+  {
+    "name": "Edital de aluno especial – FURG – PPGComp",
+    "institution": "FURG – PPGComp",
+    "remote": null,
+    "regStart": "2026-08-05",
+    "regEnd": "2026-08-10",
+    "enrollStart": "2026-08-14",
+    "enrollEnd": "2026-08-14",
+    "regUrl": "https://ppgcomp.furg.br/images/SEI_0652732_Edital_6.pdf",
+    "matches": [
+      "- 23143P Introdução à Computação de Alto Desempenho"
+    ],
+    "note": "Dados lidos do PDF do edital. Confira o PDF antes de se inscrever.",
+    "source": "edital"
   },
   {
     "name": "Disciplinas isoladas 2026.2 (alunos externos)",
