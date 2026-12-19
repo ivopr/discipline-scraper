@@ -171,23 +171,6 @@
     "source": "pgbcs-calendar"
   },
   {
-    "name": "Disciplinas isoladas 2026.2 (alunos externos)",
-    "institution": "UTFPR – PPGBIOINFO",
-    "remote": null,
-    "regStart": "2026-07-09",
-    "regEnd": "2026-07-27",
-    "enrollStart": null,
-    "enrollEnd": null,
-    "regUrl": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgbioinfo-cp/area-academica/aluno-externo/inscricao-para-alunos-externos-em-2026-2",
-    "matches": [
-      "Seminários em Bioinformática",
-      "Mineração De Dados Para Bioinformática",
-      "Tópicos Emergentes Em Bioinformática III"
-    ],
-    "note": "Seleção depende da aprovação do docente. Disciplinas (híbridas, com encontros presenciais em Cornélio Procópio): Seminários em Bioinformática; Mineração De Dados Para Bioinformática; Reconhecimento De Padrões; Tópicos Emergentes Em Bioinformática III.",
-    "source": "utfpr"
-  },
-  {
     "name": "Redação Científica (Bionorte 02/2026)",
     "institution": "UFAC – Rede Bionorte (AC)",
     "remote": true,
@@ -642,5 +625,22 @@
     "matches": [],
     "note": "Aulas: 17/09/2026 a 02/10/2026. das 14 às 18h VIRTUAL. Bionorte é doutorado em rede: confirme com a secretaria se aceita aluno de mestrado e como se inscrever (sem janela de inscrição publicada).",
     "source": "bionorte"
+  },
+  {
+    "name": "Disciplinas isoladas 2026.2 (alunos externos)",
+    "institution": "UTFPR – PPGBIOINFO",
+    "remote": null,
+    "regStart": "2026-07-09",
+    "regEnd": "2026-07-27",
+    "enrollStart": null,
+    "enrollEnd": null,
+    "regUrl": "https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgbioinfo-cp/area-academica/aluno-externo/inscricao-para-alunos-externos-em-2026-2",
+    "matches": [
+      "Seminários em Bioinformática",
+      "Mineração De Dados Para Bioinformática",
+      "Tópicos Emergentes Em Bioinformática III"
+    ],
+    "note": "Seleção depende da aprovação do docente. Disciplinas (híbridas, com encontros presenciais em Cornélio Procópio): Seminários em Bioinformática; Mineração De Dados Para Bioinformática; Reconhecimento De Padrões; Tópicos Emergentes Em Bioinformática III.",
+    "source": "utfpr"
   }
 ]
